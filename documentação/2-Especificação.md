@@ -1,91 +1,148 @@
 # Especificações do Projeto
 
-<span style="color:red">Pré-requisitos: <a href="01-Documentação de Contexto.md"> Documentação de Contexto</a></span>
+Esta etapa apresenta as especificações do projeto **SGB Magiver**, definidas a partir das necessidades identificadas no contexto do Buteco do Magaiver. São apresentadas as personas, as histórias de usuários, os requisitos funcionais e não funcionais e as restrições consideradas durante o desenvolvimento da solução.
 
-Definição do problema e ideia de solução a partir da perspectiva do usuário. É composta pela definição do  diagrama de personas, histórias de usuários, requisitos funcionais e não funcionais além das restrições do projeto.
-
-Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto
+Para a definição das especificações foram utilizadas técnicas de levantamento e organização de requisitos, como **personas**, **histórias de usuários** e **classificação de requisitos funcionais e não funcionais**. A priorização dos requisitos foi realizada considerando principalmente a importância de cada funcionalidade para o funcionamento básico do sistema.
 
 ## Personas
 
-Pedro Paulo tem 26 anos, é arquiteto recém-formado e autônomo. Pensa em se desenvolver profissionalmente através de um mestrado fora do país, pois adora viajar, é solteiro e sempre quis fazer um intercâmbio. Está buscando uma agência que o ajude a encontrar universidades na Europa que aceitem alunos estrangeiros.
+### Persona 1 — José, responsável pelo estabelecimento
 
-Enumere e detalhe as personas da sua solução. Para tanto, baseie-se tanto nos documentos disponibilizados na disciplina e/ou nos seguintes links:
+**Nome:** José  
+**Idade:** 60 anos  
+**Ocupação:** Proprietário do Buteco do Magaiver  
+**Perfil:** Responsável pela administração e pelo acompanhamento das atividades do estabelecimento.
 
-> **Links Úteis**:
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Hotmart](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [Mapa de Empatia](https://resultadosdigitais.com.br/blog/mapa-da-empatia/)
-> - [Mapa de Stalkeholders](https://www.racecomunicacao.com.br/blog/como-fazer-o-mapeamento-de-stakeholders/)
->
-Lembre-se que você deve ser enumerar e descrever precisamente e personalizada todos os clientes ideais que sua solução almeja.
+José possui experiência prática na administração do negócio, mas não possui necessariamente conhecimentos técnicos avançados em informática. Por isso, necessita de uma solução simples, objetiva e de fácil utilização.
+
+Entre suas principais necessidades estão consultar os produtos disponíveis, acompanhar o estoque, registrar informações relacionadas às vendas e consultar os valores que ainda precisam ser recebidos de clientes.
+
+**Objetivos:**
+- Ter maior controle sobre os produtos disponíveis.
+- Consultar informações do estoque de maneira rápida.
+- Registrar e acompanhar vendas realizadas para pagamento posterior.
+- Reduzir a dependência de controles manuais.
+- Encontrar as informações necessárias sem utilizar processos complexos.
+
+**Dificuldades:**
+- Necessidade de controlar diversas informações durante a rotina do estabelecimento.
+- Pouco tempo disponível para atividades administrativas.
+- Necessidade de utilizar uma ferramenta simples e intuitiva.
+- Possível dificuldade com sistemas muito complexos ou com excesso de funcionalidades.
+
+### Persona 2 — Maria, auxiliar do estabelecimento
+
+**Nome:** Maria  
+**Idade:** 58 anos  
+**Ocupação:** Auxiliar no Buteco do Magaiver  
+**Perfil:** Atua juntamente com o proprietário nas atividades diárias do estabelecimento.
+
+Maria participa da rotina operacional do estabelecimento e pode precisar consultar ou registrar informações relacionadas aos produtos, estoque e vendas. Assim como o proprietário, necessita de uma interface que seja simples e facilite a execução das tarefas.
+
+**Objetivos:**
+- Consultar os produtos cadastrados.
+- Verificar informações relacionadas ao estoque.
+- Registrar informações durante o atendimento.
+- Consultar registros de vendas e valores pendentes.
+- Utilizar o sistema sem necessidade de conhecimentos técnicos avançados.
+
+**Dificuldades:**
+- Necessidade de realizar tarefas administrativas sem interromper a rotina do estabelecimento.
+- Possível dificuldade na utilização de sistemas complexos.
+- Necessidade de acesso rápido às informações.
 
 ## Histórias de Usuários
 
-Com base na análise das personas forma identificadas as seguintes histórias de usuários:
+Com base na análise das personas e nas necessidades identificadas para o estabelecimento, foram definidas as seguintes histórias de usuários:
 
-|EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
-|--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
+### Controle de acesso
 
-Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
+| EU COMO... | QUERO/PRECISO... | PARA... |
+|---|---|---|
+| Usuário do sistema | Realizar login | Acessar as funcionalidades do sistema de forma segura |
+| Administrador | Cadastrar usuários | Permitir que outras pessoas autorizadas utilizem o sistema |
+| Administrador | Alterar dados de usuários | Manter as informações dos usuários atualizadas |
+| Administrador | Excluir usuários | Remover acessos que não sejam mais necessários |
 
-> **Links Úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User Stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de Usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 Common User Story Mistakes](https://airfocus.com/blog/user-story-mistakes/)
+### Controle de estoque
 
+| EU COMO... | QUERO/PRECISO... | PARA... |
+|---|---|---|
+| Usuário do sistema | Cadastrar produtos | Registrar os produtos comercializados pelo estabelecimento |
+| Usuário do sistema | Alterar produtos | Manter os dados dos produtos atualizados |
+| Usuário do sistema | Excluir produtos | Remover produtos que não são mais utilizados |
+| Usuário do sistema | Consultar produtos | Encontrar rapidamente as informações dos produtos |
+| Usuário do sistema | Controlar a quantidade dos produtos | Acompanhar os itens disponíveis no estoque |
+| Usuário do sistema | Organizar produtos por categoria | Facilitar a localização e organização dos produtos |
 
+### Controle de fiado
+
+| EU COMO... | QUERO/PRECISO... | PARA... |
+|---|---|---|
+| Usuário do sistema | Registrar uma venda fiada | Controlar compras realizadas para pagamento posterior |
+| Usuário do sistema | Consultar valores pendentes | Saber quanto ainda precisa ser recebido |
+| Usuário do sistema | Atualizar informações de um registro | Manter os dados das vendas atualizados |
+| Usuário do sistema | Excluir um registro | Remover informações cadastradas incorretamente ou que não sejam mais necessárias |
+| Usuário do sistema | Registrar a data de vencimento | Acompanhar quando um pagamento deverá ser realizado |
 
 ## Requisitos
 
-As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto. Para determinar a prioridade de requisitos, aplicar uma técnica de priorização de requisitos e detalhar como a técnica foi aplicada.
+As tabelas a seguir apresentam os requisitos funcionais e não funcionais identificados para o projeto. A prioridade foi definida considerando o impacto de cada requisito para o funcionamento da solução.
+
+A classificação utilizada foi:
+
+- **ALTA:** requisito essencial para o funcionamento principal do sistema.
+- **MÉDIA:** requisito importante, mas que não impede o funcionamento básico da solução.
+- **BAIXA:** requisito desejável ou relacionado a melhorias complementares.
 
 ### Requisitos Funcionais
 
-|ID    | Descrição do Requisito  | Prioridade |
-|------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+| ID | Descrição do Requisito | Prioridade |
+|---|---|---|
+| RF-001 | Permitir que o usuário realize login no sistema | ALTA |
+| RF-002 | Permitir o cadastro de usuários | ALTA |
+| RF-003 | Permitir a alteração dos dados de usuários | MÉDIA |
+| RF-004 | Permitir a exclusão de usuários | MÉDIA |
+| RF-005 | Permitir o cadastro de produtos | ALTA |
+| RF-006 | Permitir a alteração de produtos | ALTA |
+| RF-007 | Permitir a exclusão de produtos | ALTA |
+| RF-008 | Permitir a consulta de produtos | ALTA |
+| RF-009 | Permitir o controle da quantidade de produtos em estoque | ALTA |
+| RF-010 | Permitir o cadastro de categorias de produtos | MÉDIA |
+| RF-011 | Permitir a organização dos produtos por categoria | MÉDIA |
+| RF-012 | Permitir o cadastro de registros de vendas fiadas | ALTA |
+| RF-013 | Permitir a consulta de registros de vendas fiadas | ALTA |
+| RF-014 | Permitir a alteração de registros de vendas fiadas | MÉDIA |
+| RF-015 | Permitir a exclusão de registros de vendas fiadas | MÉDIA |
+| RF-016 | Permitir o registro da data de vencimento de uma venda fiada | MÉDIA |
+| RF-017 | Permitir o gerenciamento dos dados armazenados no banco de dados | ALTA |
 
-### Requisitos não Funcionais
+### Requisitos Não Funcionais
 
-|ID     | Descrição do Requisito  |Prioridade |
-|-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
-
-Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
-
-- [Requisitos Funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos Não Funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-Lembre-se que cada requisito deve corresponder à uma e somente uma
-característica alvo da sua solução. Além disso, certifique-se de que
-todos os aspectos capturados nas Histórias de Usuário foram cobertos.
+| ID | Descrição do Requisito | Prioridade |
+|---|---|---|
+| RNF-001 | O sistema deve possuir uma interface simples e intuitiva | ALTA |
+| RNF-002 | O sistema deve possuir autenticação para restringir o acesso às funcionalidades protegidas | ALTA |
+| RNF-003 | As senhas dos usuários devem ser armazenadas de forma segura, utilizando hash | ALTA |
+| RNF-004 | O sistema deve utilizar comunicação entre frontend e backend por meio de uma API | ALTA |
+| RNF-005 | O sistema deve utilizar um banco de dados relacional | ALTA |
+| RNF-006 | O sistema deve ser executável em ambiente local utilizando Docker | MÉDIA |
+| RNF-007 | O sistema deve possuir organização modular entre frontend, backend e banco de dados | MÉDIA |
+| RNF-008 | O sistema deve permitir manutenção e evolução de suas funcionalidades | MÉDIA |
+| RNF-009 | A interface deve apresentar informações de maneira clara para usuários com diferentes níveis de familiaridade com tecnologia | ALTA |
+| RNF-010 | O sistema deve possuir comunicação adequada entre os componentes da aplicação para evitar inconsistências nos dados | ALTA |
 
 ## Restrições
 
-O projeto está restrito pelos itens apresentados na tabela a seguir.
+O projeto possui algumas restrições relacionadas ao contexto acadêmico, ao ambiente de desenvolvimento e aos recursos disponíveis para sua implementação.
 
-|ID| Restrição                                             |
-|--|-------------------------------------------------------|
-|01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
-
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+| ID | Restrição |
+|---|---|
+| 01 | O projeto deve ser desenvolvido e entregue dentro do período estabelecido pela disciplina. |
+| 02 | A solução deve ser desenvolvida utilizando as tecnologias e conhecimentos disponíveis ao grupo durante o período do projeto. |
+| 03 | O projeto deve considerar a realidade de um pequeno estabelecimento com apenas dois funcionários. |
+| 04 | A solução deve ser simples o suficiente para ser utilizada pelos responsáveis pelo estabelecimento. |
+| 05 | O sistema deve ser executável em ambiente local, considerando a utilização do Docker para o banco de dados. |
+| 06 | O projeto deve respeitar o escopo definido pelo grupo e o tempo disponível para desenvolvimento durante o semestre. |
+| 07 | O desenvolvimento deve utilizar uma arquitetura composta por frontend, backend e banco de dados, respeitando as tecnologias definidas para o projeto. |
+| 08 | O projeto deve utilizar o Prisma ORM para a comunicação e gerenciamento da estrutura do banco de dados, não tendo como foco a criação manual de scripts SQL. |

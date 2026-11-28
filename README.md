@@ -1,23 +1,24 @@
-# TÍTULO DO PROJETO
+# SGB Magaiver
 
-`CURSO`
+Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)
 
-`DISCIPLINA`
+Trabalho Interdisciplinar: Aplicações para Processos de Negócios
 
-`SEMESTRE`
+Segundo semestre de 2026
 
 Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Bernardo Soares de Sousa Cozer
+* Caio Xavier Quintão
+* Daniel Luk Kardei Martins
+* Roberth Alves Parreiras
+* Roberto Junio Silva de Freitas
 
 ## Orientador
 
-* Nome completo do professor 1
+* Gleisson Albergaria Amaral
 
 ## Instruções de utilização
 
