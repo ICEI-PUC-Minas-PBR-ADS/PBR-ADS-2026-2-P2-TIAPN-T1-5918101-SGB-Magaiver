@@ -1,17 +1,21 @@
 # REFERÊNCIAS
 
-_Como um projeto de software não requer revisão bibliográfica, a inclusão das referências não é obrigatória. No entanto, caso você deseje incluir referências relacionadas às tecnologias, padrões, ou metodologias que serão usadas no seu trabalho, relacione-as de acordo com a ABNT._
+**[1.1]** - REACT. **Quick Start**. React Documentation. Disponível em: https://react.dev/learn. Acesso em: 28 nov. 2026.
 
-_Verifique no link abaixo como devem ser as referências no padrão ABNT:_
+**[1.2]** - OPENJS FOUNDATION. **Node.js Documentation**. Disponível em: https://nodejs.org/docs/latest/api/. Acesso em: 28 nov. 2026.
 
-http://portal.pucminas.br/imagedb/documento/DOC_DSC_NOME_ARQUI20160217102425.pdf
+**[1.3]** - EXPRESS. **Express.js: documentação oficial**. Disponível em: https://expressjs.com/. Acesso em: 28 nov. 2026.
 
-**[1.1]** - _ELMASRI, Ramez; NAVATHE, Sham. **Sistemas de banco de dados**. 7. ed. São Paulo: Pearson, c2019. E-book. ISBN 9788543025001._
+**[1.4]** - PRISMA. **Prisma ORM Documentation**. Disponível em: https://www.prisma.io/docs/orm. Acesso em: 28 nov. 2026.
 
-**[1.2]** - _COPPIN, Ben. **Inteligência artificial**. Rio de Janeiro, RJ: LTC, c2010. E-book. ISBN 978-85-216-2936-8._
+**[1.5]** - ORACLE. **MySQL 8.4 Reference Manual**. Disponível em: https://dev.mysql.com/doc/refman/8.4/en/. Acesso em: 28 nov. 2026.
 
-**[1.3]** - _CORMEN, Thomas H. et al. **Algoritmos: teoria e prática**. Rio de Janeiro, RJ: Elsevier, Campus, c2012. xvi, 926 p. ISBN 9788535236996._
+**[1.6]** - DOCKER. **Get Started with Docker**. Docker Documentation. Disponível em: https://docs.docker.com/get-started/. Acesso em: 28 nov. 2026.
 
-**[1.4]** - _SUTHERLAND, Jeffrey Victor. **Scrum: a arte de fazer o dobro do trabalho na metade do tempo**. 2. ed. rev. São Paulo, SP: Leya, 2016. 236, [4] p. ISBN 9788544104514._
+**[1.7]** - VITE. **Getting Started**. Vite Documentation. Disponível em: https://vite.dev/guide/. Acesso em: 28 nov. 2026.
 
-**[1.5]** - _RUSSELL, Stuart J.; NORVIG, Peter. **Inteligência artificial**. Rio de Janeiro: Elsevier, c2013. xxi, 988 p. ISBN 9788535237016._
+**[1.8]** - JONES, Michael; BRADLEY, John; SAKIMURA, Nat. **JSON Web Token (JWT)**. RFC 7519. Internet Engineering Task Force, maio 2015. Disponível em: https://www.rfc-editor.org/rfc/rfc7519.html. Acesso em: 28 nov. 2026.
+
+**[1.9]** - EXPRESS. **Routing**. Express.js Documentation. Disponível em: https://expressjs.com/en/guide/routing.html. Acesso em: 28 nov. 2026.
+
+**[1.10]** - EXPRESS. **Using middleware**. Express.js Documentation. Disponível em: https://expressjs.com/en/guide/using-middleware.html. Acesso em: 28 nov. 2026.
