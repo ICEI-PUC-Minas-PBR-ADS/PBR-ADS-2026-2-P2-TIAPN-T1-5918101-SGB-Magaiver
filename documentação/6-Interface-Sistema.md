@@ -3,7 +3,7 @@
 
 ## 6.1. Tela principal do sistema
 
-[`Tela principal do sistema`](imagem/)
+[`Tela principal do sistema`](imagem/login.png)
 
 ## 6.2. Telas do processo 1
 
